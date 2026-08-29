@@ -1,0 +1,167 @@
+{
+    "ocr": {
+        "status": "success",
+        "image": "test_data/passports/passport_01.png",
+        "text": "PASSPORT\nUNITEDSTATESOFANIERICA\nPASSEPORT\nPASAPORTE\nType/Type/Tipo Code/Code/Codigo Passport No./No du Passeport/No de Pasap\nP\nUSA\n910239248\nUSA\nSurname / Nom / Apellidos\nDE LA PAZ\nGiven Names/Prénoms/Nombres\nMICHELLE\nNationality / Nationalité ité / Nacionalidad\nUNITED STATES OF AMERICA\nDate of birth/ Date de naissance / Fecha de nacimiento\n07 Aug 1999\nPlace of birth / Lieu de naissance / Lugar de nacimiento\nSex/Sexe/Sexo\nCALIFORNIA,U.S.A.\nÈ\nDate of issue / Date de délivrance / Fecha de expedición\nAuthority/Autorité/Autoridad\n06 Feb 2008\nUnited States\nDate of expiration/Date d'expiration/Fecha de caducidad\nDepartment of State\n05 Feb 2018\nEndorsements/Mentions Spéciales/Anotaciones\nUSA\nSEE PAGE 27\nP<DELAPAZ<<MICHELLE<<<<<<<<<<<<<<<<<<<<<<<<\n9102392482USA6401171F1812051900781200<129676",
+        "confidence": 0.9734,
+        "detections": [
+            {
+                "text": "PASSPORT",
+                "confidence": 0.9999716281890869
+            },
+            {
+                "text": "UNITEDSTATESOFANIERICA",
+                "confidence": 0.9786956906318665
+            },
+            {
+                "text": "PASSEPORT",
+                "confidence": 0.9999926686286926
+            },
+            {
+                "text": "PASAPORTE",
+                "confidence": 0.9999851584434509
+            },
+            {
+                "text": "Type/Type/Tipo Code/Code/Codigo Passport No./No du Passeport/No de Pasap",
+                "confidence": 0.9808469414710999
+            },
+            {
+                "text": "P",
+                "confidence": 0.9998314380645752
+            },
+            {
+                "text": "USA",
+                "confidence": 0.9999571442604065
+            },
+            {
+                "text": "910239248",
+                "confidence": 0.9999983310699463
+            },
+            {
+                "text": "USA",
+                "confidence": 0.999927818775177
+            },
+            {
+                "text": "Surname / Nom / Apellidos",
+                "confidence": 0.9528912305831909
+            },
+            {
+                "text": "DE LA PAZ",
+                "confidence": 0.9092687964439392
+            },
+            {
+                "text": "Given Names/Prénoms/Nombres",
+                "confidence": 0.9949528574943542
+            },
+            {
+                "text": "MICHELLE",
+                "confidence": 0.9999853372573853
+            },
+            {
+                "text": "Nationality / Nationalité ité / Nacionalidad",
+                "confidence": 0.9615806341171265
+            },
+            {
+                "text": "UNITED STATES OF AMERICA",
+                "confidence": 0.9844450950622559
+            },
+            {
+                "text": "Date of birth/ Date de naissance / Fecha de nacimiento",
+                "confidence": 0.981895387172699
+            },
+            {
+                "text": "07 Aug 1999",
+                "confidence": 0.9978545904159546
+            },
+            {
+                "text": "Place of birth / Lieu de naissance / Lugar de nacimiento",
+                "confidence": 0.9873331785202026
+            },
+            {
+                "text": "Sex/Sexe/Sexo",
+                "confidence": 0.999817430973053
+            },
+            {
+                "text": "CALIFORNIA,U.S.A.",
+                "confidence": 0.9819764494895935
+            },
+            {
+                "text": "È",
+                "confidence": 0.8381000757217407
+            },
+            {
+                "text": "Date of issue / Date de délivrance / Fecha de expedición",
+                "confidence": 0.9905802607536316
+            },
+            {
+                "text": "Authority/Autorité/Autoridad",
+                "confidence": 0.9873231053352356
+            },
+            {
+                "text": "06 Feb 2008",
+                "confidence": 0.9994259476661682
+            },
+            {
+                "text": "United States",
+                "confidence": 0.9998419880867004
+            },
+            {
+                "text": "Date of expiration/Date d'expiration/Fecha de caducidad",
+                "confidence": 0.9975811839103699
+            },
+            {
+                "text": "Department of State",
+                "confidence": 0.9550841450691223
+            },
+            {
+                "text": "05 Feb 2018",
+                "confidence": 0.998558759689331
+            },
+            {
+                "text": "Endorsements/Mentions Spéciales/Anotaciones",
+                "confidence": 0.9972032308578491
+            },
+            {
+                "text": "USA",
+                "confidence": 0.9999343752861023
+            },
+            {
+                "text": "SEE PAGE 27",
+                "confidence": 0.9290904402732849
+            },
+            {
+                "text": "P<DELAPAZ<<MICHELLE<<<<<<<<<<<<<<<<<<<<<<<<",
+                "confidence": 0.7205845713615417
+            },
+            {
+                "text": "9102392482USA6401171F1812051900781200<129676",
+                "confidence": 0.9979059100151062
+            }
+        ]
+    },
+    "mrz": {
+        "status": "success",
+        "document_type": "P",
+        "issuing_country": "DEL",
+        "surname": "APAZ",
+        "given_names": "MICHELLE",
+        "passport_number": "910239248",
+        "nationality": "USA",
+        "date_of_birth": "1964-01-17",
+        "sex": "F",
+        "date_of_expiry": "2018-12-05",
+        "personal_number": "9007812001296",
+        "validation": {
+            "passport_number": true,
+            "date_of_birth": true,
+            "date_of_expiry": true,
+            "personal_number": true,
+            "composite": true,
+            "mrz_valid": true
+        },
+        "mrz_lines": [
+            "P<DELAPAZ<<MICHELLE<<<<<<<<<<<<<<<<<<<<<<<<<",
+            "9102392482USA6401171F1812051900781200<129676"
+        ]
+    }
+}

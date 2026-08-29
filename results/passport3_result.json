@@ -1,0 +1,69 @@
+{
+    "image": "A:\\AI Document Screening\\test_data\\passports\\passport3.jpeg",
+    "document_detection": {
+        "document_type": "NON-PASSPORT",
+        "is_passport": false,
+        "confidence": 0.0,
+        "status": "REJECT",
+        "reasons": [],
+        "passport_keywords_found": [],
+        "mrz_like_lines": []
+    },
+    "ocr": {
+        "status": "success",
+        "image": "A:\\AI Document Screening\\test_data\\passports\\passport3.jpeg",
+        "processed_image": "A:\\AI Document Screening\\test_data\\passports\\passport3.jpeg",
+        "text": "Electronics &\nKL\nCommunication\nEngineering\nIDEEMEOTORUNIVERSITY\nD\n2025-2028\n服UIND\n400\nmw\nIssinit",
+        "confidence": 0.8663,
+        "detections": [
+            {
+                "text": "Electronics &",
+                "confidence": 0.9929543137550354
+            },
+            {
+                "text": "KL",
+                "confidence": 0.9971790313720703
+            },
+            {
+                "text": "Communication",
+                "confidence": 0.9999929666519165
+            },
+            {
+                "text": "Engineering",
+                "confidence": 0.9999876618385315
+            },
+            {
+                "text": "IDEEMEOTORUNIVERSITY",
+                "confidence": 0.8561069369316101
+            },
+            {
+                "text": "D",
+                "confidence": 0.9999390840530396
+            },
+            {
+                "text": "2025-2028",
+                "confidence": 0.9999802708625793
+            },
+            {
+                "text": "服UIND",
+                "confidence": 0.7457185983657837
+            },
+            {
+                "text": "400",
+                "confidence": 0.8618161678314209
+            },
+            {
+                "text": "mw",
+                "confidence": 0.46938565373420715
+            },
+            {
+                "text": "Issinit",
+                "confidence": 0.6066490411758423
+            }
+        ]
+    },
+    "mrz": {
+        "status": "not_applicable",
+        "message": "Document is not identified as a passport"
+    }
+}

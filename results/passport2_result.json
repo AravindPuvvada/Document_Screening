@@ -1,0 +1,148 @@
+{
+    "image": "A:\\AI Document Screening\\test_data\\passports\\passport2.png",
+    "document_detection": {
+        "document_type": "PASSPORT",
+        "is_passport": true,
+        "confidence": 0.6,
+        "status": "PASS",
+        "reasons": [
+            "Passport MRZ prefix found",
+            "Passport fields found: 2",
+            "Two MRZ-like lines found"
+        ],
+        "passport_keywords_found": [
+            "DATE OF BIRTH",
+            "PLACE OF BIRTH"
+        ],
+        "mrz_like_lines": [
+            "P<INDGANNAVARAPU<<RAMA<LAKSHMI<KUMARI<<<<<<<",
+            "C4304873<7IND7001017F34101412067011210724<52"
+        ]
+    },
+    "ocr": {
+        "status": "success",
+        "image": "A:\\AI Document Screening\\test_data\\passports\\passport2.png",
+        "processed_image": "A:\\AI Document Screening\\test_data\\passports\\passport2.png",
+        "text": "Gmutć  /Paspon No\nPOHLHODORODNg\nINL\nSRGRT/INDIAN\nC4304873\n34/sunome\nGANNAVARAPU\nfäqg.not  / Given Nameds)\nRAMA LAKSHMI KUMARI\ngranfafa / Date of Birth\nPan/Sex\n01/01/1970\nF\na / Place of Birth\nPEDANAANDHRA PRADESH\n/Place ofIssue\nVIJAYAWADA\nant à  fafia / Date of Issue\nmofia 我 fafa / Date ol Expiry\n15/10/2024\n14/10/2034\nP<INDGANNAVARAPU<<RAMA<LAKSHMI<KUMARI<<<<<<<\nC4304873<7IND7001017F34101412067011210724<52",
+        "confidence": 0.8547,
+        "detections": [
+            {
+                "text": "Gmutć  /Paspon No",
+                "confidence": 0.7415242791175842
+            },
+            {
+                "text": "POHLHODORODNg",
+                "confidence": 0.3195047676563263
+            },
+            {
+                "text": "INL",
+                "confidence": 0.6096155643463135
+            },
+            {
+                "text": "SRGRT/INDIAN",
+                "confidence": 0.7868693470954895
+            },
+            {
+                "text": "C4304873",
+                "confidence": 0.9993696808815002
+            },
+            {
+                "text": "34/sunome",
+                "confidence": 0.6288344860076904
+            },
+            {
+                "text": "GANNAVARAPU",
+                "confidence": 0.9999929666519165
+            },
+            {
+                "text": "fäqg.not  / Given Nameds)",
+                "confidence": 0.7316892743110657
+            },
+            {
+                "text": "RAMA LAKSHMI KUMARI",
+                "confidence": 0.9778906106948853
+            },
+            {
+                "text": "granfafa / Date of Birth",
+                "confidence": 0.8530299067497253
+            },
+            {
+                "text": "Pan/Sex",
+                "confidence": 0.6771761178970337
+            },
+            {
+                "text": "01/01/1970",
+                "confidence": 0.9999145269393921
+            },
+            {
+                "text": "F",
+                "confidence": 0.999679684638977
+            },
+            {
+                "text": "a / Place of Birth",
+                "confidence": 0.9359208345413208
+            },
+            {
+                "text": "PEDANAANDHRA PRADESH",
+                "confidence": 0.9795764088630676
+            },
+            {
+                "text": "/Place ofIssue",
+                "confidence": 0.8337689638137817
+            },
+            {
+                "text": "VIJAYAWADA",
+                "confidence": 0.9999164342880249
+            },
+            {
+                "text": "ant à  fafia / Date of Issue",
+                "confidence": 0.7823275327682495
+            },
+            {
+                "text": "mofia 我 fafa / Date ol Expiry",
+                "confidence": 0.8107768893241882
+            },
+            {
+                "text": "15/10/2024",
+                "confidence": 0.9999648332595825
+            },
+            {
+                "text": "14/10/2034",
+                "confidence": 0.9998399019241333
+            },
+            {
+                "text": "P<INDGANNAVARAPU<<RAMA<LAKSHMI<KUMARI<<<<<<<",
+                "confidence": 0.992122232913971
+            },
+            {
+                "text": "C4304873<7IND7001017F34101412067011210724<52",
+                "confidence": 0.9983159899711609
+            }
+        ]
+    },
+    "mrz": {
+        "status": "success",
+        "document_type": "P",
+        "issuing_country": "IND",
+        "surname": "GANNAVARAPU",
+        "given_names": "RAMA LAKSHMI KUMARI",
+        "passport_number": "C4304873",
+        "nationality": "IND",
+        "date_of_birth": "1970-01-01",
+        "sex": "F",
+        "date_of_expiry": "2034-10-14",
+        "personal_number": "2067011210724",
+        "validation": {
+            "passport_number": true,
+            "date_of_birth": true,
+            "date_of_expiry": true,
+            "personal_number": true,
+            "composite": true,
+            "mrz_valid": true
+        },
+        "mrz_lines": [
+            "P<INDGANNAVARAPU<<RAMA<LAKSHMI<KUMARI<<<<<<<",
+            "C4304873<7IND7001017F34101412067011210724<52"
+        ]
+    }
+}
